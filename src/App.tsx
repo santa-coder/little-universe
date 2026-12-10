@@ -802,7 +802,7 @@ function FinalSurprise() {
     update(current => ({ ...current, finalViewed: true }))
   }
   const share = async () => {
-    const url = window.location.origin
+    const url = window.location.origin + import.meta.env.BASE_URL
     if (navigator.share) await navigator.share({ title: `${friend.name}'s Little Universe`, url }).catch(() => undefined)
     else await navigator.clipboard?.writeText(url)
   }
@@ -908,7 +908,7 @@ function AppRoutes() {
 export default function App() {
   return (
     <StoreProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <AppRoutes />
       </BrowserRouter>
     </StoreProvider>
