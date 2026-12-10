@@ -11,7 +11,7 @@ import SecretRoom from './SecretRoom'
 import Reasons from './Reasons'
 import { Bloom, Burst, Sky, playSfx, useMusic, useRain, type Sfx } from './magic'
 
-const STORAGE_KEY = 'Madams-little-universe-v1'
+const STORAGE_KEY = 'Pritikas-little-universe-v1'
 
 type AppState = {
   version: 1

@@ -8,11 +8,11 @@ Object.defineProperty(window, 'scrollTo', {
   writable: true,
 })
 
-describe("Madam's Little Universe", () => {
+describe("Pritika's Little Universe", () => {
   it('renders the welcome portal', () => {
     window.history.pushState({}, '', '/')
     render(<App />)
-    expect(screen.getByText('Hey Madam!')).toBeInTheDocument()
+    expect(screen.getByText('Hey Pritika!')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /enter my universe/i })).toBeInTheDocument()
   })
 

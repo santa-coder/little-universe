@@ -1,4 +1,4 @@
-# Madam's Little Universe
+# Pritika's Little Universe
 
 A responsive, local-first interactive happiness experience built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, and React Router.
 
@@ -37,4 +37,4 @@ npm run preview
 - `/final-surprise` - Final Surprise
 - `/settings` - Settings
 
-Progress, stars, favorites, garden state, game records, and settings are stored locally in the browser under the versioned `Madams-little-universe-v1` key.
+Progress, stars, favorites, garden state, game records, and settings are stored locally in the browser under the versioned `Pritikas-little-universe-v1` key.

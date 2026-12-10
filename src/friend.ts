@@ -1,6 +1,6 @@
 // Make it hers: change the words in this file. Nothing else needs editing.
 export const friend = {
-  name: 'Madam',          // how the site greets her
+  name: 'Pritika',          // how the site greets her
   initial: 'P',           // letter on the envelope seal
   from: 'Rithik',       // your name or nickname
 
