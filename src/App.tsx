@@ -7,6 +7,7 @@ import {
 } from 'lucide-react'
 import './App.css'
 import { friend } from './friend'
+import SecretRoom from './SecretRoom'
 import { Bloom, Burst, Sky, playSfx, useMusic, useRain, type Sfx } from './magic'
 
 const STORAGE_KEY = 'Madams-little-universe-v1'
@@ -693,6 +694,7 @@ function AppreciationWall() {
 
 function TreasureHunt() {
   const { state } = useStore()
+  const sfx = useSfx()
   const [room, setRoom] = useState(false)
   const complete = state.stars.length === 7
   const messages: Record<string, string> = {
@@ -709,7 +711,7 @@ function TreasureHunt() {
           <div className="found-list">{state.stars.map(id => <p key={id}>✓ {messages[id]}</p>)}</div>
           {complete ? <motion.button className="secret-door" onClick={() => setRoom(true)} initial={{ scale: .9 }} animate={{ scale: 1 }}>Open the secret room <Sparkles /></motion.button> : <p className="hunt-hint">Explore the universe and look for small stars near the content.</p>}
         </div>
-        {room && <motion.section className="secret-room" initial={{ opacity: 0 }} animate={{ opacity: 1 }}><span>🌙</span><h2>You found the secret room</h2><p>You made it to the end of every little hunt. This room believes in you and hopes you found a few smiles along the way.</p><button className="secondary-button" onClick={() => setRoom(false)}>Close room</button></motion.section>}
+        {room && <SecretRoom onClose={() => setRoom(false)} onLight={() => sfx('star')} />}
       </section>
     </PageShell>
   )
