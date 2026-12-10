@@ -21,8 +21,8 @@ export const friend = {
     "So I built this, one star and one flower at a time, thinking about how you might smile when you found them.",
     "Thank you for being in my life. Ordinary days feel better when i think about you.",
     "On the days you feel tired or doubt yourself, come back here and remember that someone thinks you're really special.",
+    "Making you smile is my favorite thing and caring for you is my favorite responsibility. I hope this little universe brings you a smile.",
     "Our bond is a gift I treasure every day. And if you ever feel lonely, remember that someone is thinking of you.",
-    "Making you smile is my favorite thing and caring for you is my favorite responsibility. I hope this little universe brings you a smile ...",
     "That someone is me. 🌷",
   ],
 }

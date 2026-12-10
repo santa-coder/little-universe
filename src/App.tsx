@@ -8,6 +8,7 @@ import {
 import './App.css'
 import { friend } from './friend'
 import SecretRoom from './SecretRoom'
+import Reasons from './Reasons'
 import { Bloom, Burst, Sky, playSfx, useMusic, useRain, type Sfx } from './magic'
 
 const STORAGE_KEY = 'Madams-little-universe-v1'
@@ -677,9 +678,11 @@ const appreciationCards = [
 ]
 
 function AppreciationWall() {
+  const sfx = useSfx()
   const [selected, setSelected] = useState<number | null>(null)
   return (
     <PageShell title="The appreciation wall" eyebrow="Kind words to keep nearby" route="/appreciation-wall">
+      <Reasons onTap={() => sfx('star')} />
       <section className="wall-layout">
         <StarCollectible id="wall" label="appreciation star" />
         {appreciationCards.map((text, i) => (
